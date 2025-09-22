@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+      <img src="https://i.pinimg.com/736x/55/27/89/552789ccf1e4e919e17930976a5e62c9.jpg" 
+           alt="Logo" width="70">
+      <h1>Web Music Player</h1>
+      <a href="login.html" class="signup">SIGNUP</a>
+   </header>
+
+   <main>
+      <div class="searchbar">
+        <input id="searchbox" type="text" placeholder="What do you want to play?">
+      </div>
+
+      <div class="player">
+        <audio id="audio"></audio>
+
+        <h2 id="song-title">Select a song</h2>
+
+        <div class="controls">
+          <button id="prev">⏮</button>
+          <button id="play">▶</button>
+          <button id="pause">⏸</button>
+          <button id="stop">⏹</button>
+          <button id="next">⏭</button>
+        </div>
+
+        <div class="volume-control">
+          <label>Volume:</label>
+          <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+        </div>
+      </div>
+   </main>
+
+   <footer>
+      <p>© 2025 Web Music Player | B.Tech CSE Project</p>
+   </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
